@@ -1,6 +1,5 @@
 *cool markdown*
 **jia cu**
--a
--b
--c
-
+- a
+- b
+- c
